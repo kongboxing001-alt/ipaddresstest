@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>IP Address Test Support</title>
+<style>
+:root{--bg:#F3F6F8;--card:#FFFFFF;--text:#16222A;--sub:#5F6F7A;--accent:#0A78A8;--line:#DDE5EA}
+@media (prefers-color-scheme:dark){:root{--bg:#0F1519;--card:#182128;--text:#E8EEF2;--sub:#93A3AD;--accent:#37B0D9;--line:#26323A}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","PingFang TC","Noto Sans SC","Noto Sans TC",sans-serif}
+main{max-width:680px;margin:0 auto;padding:40px 16px 64px}
+h1{font-weight:700;font-size:32px;line-height:1.2;margin:0 0 6px}
+h2{font-size:18px;margin:26px 0 4px}p{margin:0 0 10px}.sub{color:var(--sub);font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:20px 0}
+nav{display:flex;gap:14px;flex-wrap:wrap;margin:0 0 28px;font-size:15px}a{color:var(--accent)}
+section+section{border-top:1px solid var(--line);margin-top:44px;padding-top:34px}
+footer{color:var(--sub);font-size:14px;margin-top:40px}
+</style></head><body><main>
+<nav><a href="#en">English</a><a href="#zh-Hans">简体中文</a><a href="#zh-Hant">繁體中文</a><a href="privacy.html">Privacy Policy</a></nav>
+
+<section id="en" lang="en">
+<h1>IP Address Test Support</h1>
+<p class="sub">Help with IP Address Test: Ping, Traceroute, Port Check, IP Lookup and DNS Lookup for any IP address or domain.</p>
+<div class="card"><p><strong>Contact us:</strong> <a href="mailto:tom555090@gmail.com?subject=IP%20Address%20Test">tom555090@gmail.com</a></p><p class="sub">Tell us your iPhone or iPad model, iOS version, the address you tested and whether you were on Wi-Fi or cellular. We usually reply within two business days.</p></div>
+<h2>Ping shows "Timed out" but the website works</h2>
+<p>Many servers block ping (ICMP). When no ping replies come back, the app tests a TCP connection on port 443 and then 80 instead, and shows those results below.</p>
+<h2>Traceroute shows * * *</h2>
+<p>Some routers don't answer trace probes. That is normal and doesn't mean the connection is broken. If the rest of the route stays silent, the app stops after five silent hops. Use Ping to check whether the destination is reachable.</p>
+<h2>Port Check says "No reply"</h2>
+<p>"Open" means a service is listening. "Closed" means the host refused the connection. "No reply" usually means a firewall dropped the request.</p>
+<h2>I can't reach devices on my own network</h2>
+<p>iOS asks before an app can talk to devices on your local network, such as your router at 192.168.x.x. If you tapped Don't Allow, open Settings › Privacy &amp; Security › Local Network and turn on IP Address Test.</p>
+<h2>How accurate is the location?</h2>
+<p>Location shows where the network is registered, not where a person is. Country data comes from DB-IP; province, city and ISP for mainland China addresses come from ip2region; ASN, owner and Whois come from RIPEstat.</p>
+<h2>Free tests and the subscription</h2>
+<p>You can run 2 tests for free. After that, a yearly subscription ($19.99 in the US, prices vary by country) gives unlimited tests. Checking your own IP is always free. A test only counts when it actually starts; typos and lost connections don't count.</p>
+<h2>Restore or cancel</h2>
+<p>To restore on a new device, open Settings in the app › Restore Purchases. To cancel, open Settings › your name › Subscriptions on your iPhone at least 24 hours before it renews.</p>
+</section>
+
+<section id="zh-Hans" lang="zh-Hans">
+<h1>IP地址测试 帮助</h1>
+<p class="sub">IP地址测试：对任意 IP 地址或域名做 Ping、路由追踪、端口检测、IP 查询和域名解析。</p>
+<div class="card"><p><strong>联系我们：</strong><a href="mailto:tom555090@gmail.com?subject=IP%20Address%20Test">tom555090@gmail.com</a></p><p class="sub">请写上你的 iPhone 或 iPad 型号、iOS 版本、测试的地址，以及当时用的是 Wi-Fi 还是蜂窝网络。我们一般两个工作日内回复。</p></div>
+<h2>Ping 显示“超时”，但网站能打开</h2>
+<p>很多服务器屏蔽 Ping（ICMP）。收不到 Ping 回应时，App 会改用 TCP 连接测 443 端口，再测 80 端口，结果显示在下面。</p>
+<h2>路由追踪显示 * * *</h2>
+<p>有些路由器不回应追踪包，这很正常，不代表网络断了。如果后面一直没有回应，连续 5 跳后 App 会停下。可以用 Ping 看看目的地通不通。</p>
+<h2>端口检测显示“无回应”</h2>
+<p>“开放”表示有服务在监听；“关闭”表示主机拒绝了连接；“无回应”通常是被防火墙挡了。</p>
+<h2>连不上自己局域网里的设备</h2>
+<p>App 访问局域网里的设备（比如 192.168.x.x 的路由器）前，iOS 会先询问。如果当时点了“不允许”，请到“设置 › 隐私与安全性 › 本地网络”里打开 IP地址测试。</p>
+<h2>归属地准不准？</h2>
+<p>归属地表示这个网络登记在哪里，不代表某个人的位置。国家数据来自 DB-IP；中国大陆地址的省、市和运营商来自 ip2region；ASN、所有者和 Whois 来自 RIPEstat。</p>
+<h2>免费次数和订阅</h2>
+<p>可以免费测 2 次。之后订阅包年（美国 $19.99，各国价格不同）即可不限次数。查本机 IP 一直免费。只有真正开始测试才算一次，输错地址、网络断开都不算。</p>
+<h2>恢复购买和取消订阅</h2>
+<p>在新设备上恢复：打开 App 里的“设置 › 恢复购买”。取消订阅：在 iPhone 的“设置 › 你的名字 › 订阅”里操作，至少在续费前 24 小时取消。</p>
+</section>
+
+<section id="zh-Hant" lang="zh-Hant">
+<h1>IP位址測試 說明</h1>
+<p class="sub">IP位址測試：對任何 IP 位址或網域進行 Ping、路由追蹤、連接埠檢測、IP 查詢和網域查詢。</p>
+<div class="card"><p><strong>聯絡我們：</strong><a href="mailto:tom555090@gmail.com?subject=IP%20Address%20Test">tom555090@gmail.com</a></p><p class="sub">請寫上你的 iPhone 或 iPad 型號、iOS 版本、測試的位址，以及當時使用 Wi-Fi 還是行動網路。我們通常在兩個工作天內回覆。</p></div>
+<h2>Ping 顯示「逾時」，但網站可以開啟</h2>
+<p>很多伺服器會封鎖 Ping（ICMP）。收不到 Ping 回應時，App 會改用 TCP 連線測試 443 連接埠，再測 80 連接埠，結果顯示在下方。</p>
+<h2>路由追蹤顯示 * * *</h2>
+<p>有些路由器不回應追蹤封包，這很正常，不代表網路斷線。如果後面一直沒有回應，連續 5 跳後 App 會停止。可以用 Ping 確認目的地是否連得到。</p>
+<h2>連接埠檢測顯示「無回應」</h2>
+<p>「開放」表示有服務在監聽；「關閉」表示主機拒絕了連線；「無回應」通常是被防火牆擋下。</p>
+<h2>連不上自己區域網路中的裝置</h2>
+<p>App 存取區域網路中的裝置（例如 192.168.x.x 的路由器）前，iOS 會先詢問。如果當時點了「不允許」，請到「設定 › 隱私權與安全性 › 區域網路」開啟 IP位址測試。</p>
+<h2>位置準不準？</h2>
+<p>位置表示這個網路登記在哪裡，不代表某個人的位置。國家資料來自 DB-IP；中國大陸位址的省、市和電信業者來自 ip2region；ASN、所有者和 Whois 來自 RIPEstat。</p>
+<h2>免費次數和訂閱</h2>
+<p>可以免費測試 2 次。之後訂閱年費方案（美國 $19.99，各國價格不同）即可不限次數。查本機 IP 一直免費。只有真正開始測試才算一次，輸錯位址、網路中斷都不算。</p>
+<h2>回復購買和取消訂閱</h2>
+<p>在新裝置上回復：開啟 App 裡的「設定 › 回復購買」。取消訂閱：在 iPhone 的「設定 › 你的名字 › 訂閱項目」操作，至少在續訂前 24 小時取消。</p>
+</section>
+<footer>IP Address Test · <a href="privacy.html">Privacy Policy / 隐私政策 / 隱私權政策</a></footer>
+</main></body></html>
